@@ -142,7 +142,7 @@ const CONFIG = {
   },
   seo: {
     title: 'Portfolio of Ke Wang',
-    description: 'Game Developer | Real-time Graphics & Network Programming',
+    description: 'Game Developer',
     imageURL: 'https://github.com/BREVIC3PS/Portfolio/blob/main/GIFs/P.png?raw=true',
   },
   social: {
@@ -175,13 +175,10 @@ const CONFIG = {
     'C/C++',
     'Python',
     'Linux',
-    'Assembly Language',
     'Computer Network',
     'Unreal Engine',
     'Game Design & Development',
     'Git',
-    'CMake',
-    'OpenGL',
     'Computer Graphics',
     'Ray Tracing',
     'Parallel & Distributed Computing',
