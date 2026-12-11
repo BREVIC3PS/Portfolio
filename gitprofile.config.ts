@@ -36,6 +36,11 @@ const CONFIG = {
       // To hide the `External Projects` section, keep it empty.
       projects: [
         {
+          title: 'RCGame',
+          description:
+            'Multiplayer RC armored-vehicle combat prototype in Godot 4.7 with team modes, AI opponents, ENet LAN and Steam P2P. Key tech: rollback netcode via netfox on a custom Godot physics-rollback build, and server-authoritative AI for navigation, aiming and combat.',
+        },
+        {
           title: 'Unreal Engine 5 Action-RPG',
           description:
             'Character behaviors, weapon equipping, directional hit reactions and combat strategies in C++. Chaos destruction with breakable objects and loot, plus a HUD for gold and XP. Bow shooting, multi-weapon mechanics, parkour and AI enemies.',
