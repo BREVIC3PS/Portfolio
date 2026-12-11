@@ -176,22 +176,22 @@ const CONFIG = {
     {
       company: 'Tencent',
       position: 'Game Developer',
-      from: '2025',
+      from: '08/2025',
       to: 'Present',
       companyLink: '',
     },
     {
       company: 'Tencent',
       position: 'Intern',
-      from: 'May 2024',
-      to: 'August 2024',
+      from: '05/2024',
+      to: '08/2024',
       companyLink: '',
     },
     {
       company: 'USC WiDeS Lab',
       position: 'Student Worker, Ray Tracer CUDA Implementation',
-      from: 'Feb 2024',
-      to: 'Present',
+      from: '02/2024',
+      to: '05/2025',
     },
   ],
   certifications: [
@@ -206,14 +206,14 @@ const CONFIG = {
     {
       institution: 'University of Southern California',
       degree: 'Master of Science in Electrical Engineering',
-      from: '2023',
-      to: '2025',
+      from: '09/2023',
+      to: '06/2025',
     },
     {
       institution: 'Xidian University',
       degree: 'Bachelor of Engineering in Space Information and Digital Technology',
-      from: '2018',
-      to: '2022',
+      from: '09/2018',
+      to: '07/2022',
     },
   ],
   publications: [
