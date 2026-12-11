@@ -41,6 +41,53 @@ const CONFIG = {
             'Multiplayer RC armored-vehicle combat prototype in Godot 4.7 with team modes, AI opponents, ENet LAN and Steam P2P. Key tech: rollback netcode via netfox on a custom Godot physics-rollback build, and server-authoritative AI for navigation, aiming and combat.',
         },
         {
+          title: 'Physic-based Coin Pusher',
+          description:
+            'This demonstration showcases a coin pusher simulation on a customized physics engine that I developed from scratch, integrated into the PrimeEngine framework.',
+          imageUrl:
+            'https://github.com/BREVIC3PS/Portfolio/blob/main/GIFs/CoinPusher.gif?raw=true',
+          link: 'https://www.bilibili.com/video/BV1KwB5YpETv/?vd_source=c1f57a90367f7b050704410001c7d2a5',
+        },
+        {
+          title: 'Frustum Culling',
+          description: 'Frustum Culling feature on PrimeEngine',
+          imageUrl:
+            'https://github.com/BREVIC3PS/Portfolio/blob/main/GIFs/FrustumCulling.gif?raw=true',
+          link: 'https://github.com/BREVIC3PS/Portfolio/blob/main/GIFs/FrustumCulling.gif',
+        },
+        {
+          title: 'Aiming Objects',
+          description: 'Moving Objects on PrimeEngine',
+          imageUrl:
+            'https://github.com/BREVIC3PS/Portfolio/blob/main/GIFs/AimingObjects.gif?raw=true',
+          link: 'https://github.com/BREVIC3PS/Portfolio/blob/main/GIFs/AimingObjects.gif',
+        },
+        {
+          title: 'Physics',
+          description: 'Physics collision and gravity on PrimeEngine',
+          imageUrl:
+            'https://github.com/BREVIC3PS/Portfolio/blob/main/GIFs/PhysicsAndCollision.gif?raw=true',
+          link: 'https://github.com/BREVIC3PS/Portfolio/blob/main/GIFs/PhysicsAndCollision.gif',
+        },
+        {
+          title: 'Floating Skateboard',
+          description: 'A physical floating skateboard in UE5, WIP',
+          imageUrl:
+            'https://gd-hbimg.huaban.com/062b7dbc50ca3953b84bfddaa8c7d3fa0d310f5e4d0ec-cp9x66_fw658',
+        },
+        {
+          title: 'UDP-Based Reliable File Transfer',
+          description:
+            'A UDP-Based reliable file transfer software, aiming to act like scp but better performance',
+          link: 'https://www.youtube.com/watch?v=UfwsEprvFnA',
+        },
+        {
+          title: 'TCP Modification',
+          description:
+            'Some adjustments were made to the source TCP protocol files in the Linux 5.4 kernel to enhance its performance in high-loss networks',
+          link: 'https://youtu.be/UC5skvMYSiA',
+        },
+        {
           title: 'Unreal Engine 5 Action-RPG',
           description:
             'Character behaviors, weapon equipping, directional hit reactions and combat strategies in C++. Chaos destruction with breakable objects and loot, plus a HUD for gold and XP. Bow shooting, multi-weapon mechanics, parkour and AI enemies.',
@@ -74,12 +121,6 @@ const CONFIG = {
             'An unpublished game engine with physics-based animation, frustum culling, coin-pusher and network modules.',
           imageUrl:
             'https://github.com/BREVIC3PS/Portfolio/blob/main/GIFs/PhysicsAndCollision.gif?raw=true',
-        },
-        {
-          title: 'Reliable Network Transfer',
-          description:
-            'A UDP-based reliable file transfer tool aiming to act like scp with better performance, plus TCP protocol modifications in the Linux 5.4 kernel for high-loss networks.',
-          link: 'https://www.youtube.com/watch?v=UfwsEprvFnA',
         },
       ],
     },
@@ -134,16 +175,22 @@ const CONFIG = {
   experiences: [
     {
       company: 'Tencent',
-      position: '',
+      position: 'Intern',
       from: 'May 2024',
       to: 'August 2024',
       companyLink: '',
     },
     {
       company: 'USC WiDeS Lab',
-      position: 'Ray Tracer CUDA Implementation',
+      position: 'Student Worker, Ray Tracer CUDA Implementation',
       from: 'Feb 2024',
       to: 'Present',
+    },
+    {
+      company: 'FESCO',
+      position: 'Software Engineer',
+      from: 'April 2023',
+      to: 'August 2023',
     },
   ],
   certifications: [
@@ -157,16 +204,15 @@ const CONFIG = {
   educations: [
     {
       institution: 'University of Southern California',
-      degree: 'Master of Science in Electrical Engineering | GPA 3.8/4.0',
-      from: '09/2023',
-      to: '06/2025',
+      degree: 'Master of Science in Electrical Engineering',
+      from: '2023',
+      to: '2025',
     },
     {
       institution: 'Xidian University',
-      degree:
-        'Bachelor of Engineering in Space Information and Digital Technology | GPA 3.7/4.0',
-      from: '09/2018',
-      to: '07/2022',
+      degree: 'Bachelor of Engineering in Space Information and Digital Technology',
+      from: '2018',
+      to: '2022',
     },
   ],
   publications: [
