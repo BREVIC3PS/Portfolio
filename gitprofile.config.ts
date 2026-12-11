@@ -39,6 +39,7 @@ const CONFIG = {
           title: 'RCGame',
           description:
             'Multiplayer RC armored-vehicle combat prototype in Godot 4.7 with team modes, AI opponents, ENet LAN and Steam P2P. Key tech: rollback netcode via netfox on a custom Godot physics-rollback build, and server-authoritative AI for navigation, aiming and combat.',
+          link: '',
         },
         {
           title: 'Physic-based Coin Pusher',
