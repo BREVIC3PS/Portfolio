@@ -175,6 +175,13 @@ const CONFIG = {
   experiences: [
     {
       company: 'Tencent',
+      position: 'Game Developer',
+      from: '2025',
+      to: 'Present',
+      companyLink: '',
+    },
+    {
+      company: 'Tencent',
       position: 'Intern',
       from: 'May 2024',
       to: 'August 2024',
