@@ -50,6 +50,14 @@ const CONFIG = {
           link: 'https://www.bilibili.com/video/BV1KwB5YpETv/?vd_source=c1f57a90367f7b050704410001c7d2a5',
         },
         {
+          title: 'Physics Engine (10/2024 - 12/2024)',
+          description:
+            'Multithreaded physics engine with staged updates, GJK & EPA collision response and Baumgarte stabilization. Demonstrated with a coin-pusher scoring simulation.',
+          imageUrl:
+            'https://github.com/BREVIC3PS/Portfolio/blob/main/GIFs/CoinPusher.gif?raw=true',
+          link: 'https://www.bilibili.com/video/BV1KwB5YpETv/?vd_source=c1f57a90367f7b050704410001c7d2a5',
+        },
+        {
           title: 'Frustum Culling',
           description: 'Frustum Culling feature on PrimeEngine',
           imageUrl:
@@ -103,6 +111,12 @@ const CONFIG = {
           imageUrl:
             'https://github.com/BREVIC3PS/Portfolio/blob/main/GIFs/FrustumCulling.gif?raw=true',
           link: 'https://github.com/BREVIC3PS/Render_Project',
+        },
+        {
+          title: 'Point Cloud Ray Tracer (5G Digital Twins)',
+          description:
+            'C++ ray tracer for million-triangle point-cloud scenes with BVH and visibility matrices. CUDA acceleration improves performance by ~75%, OptiX builds visibility matrices ~100x faster than CUDA, and bitset compression cuts storage by 3-10x.',
+          link: '',
         },
         {
           title: 'Jet',
@@ -169,8 +183,10 @@ const CONFIG = {
     'CMake',
     'OpenGL',
     'Computer Graphics',
+    'Ray Tracing',
     'Parallel & Distributed Computing',
     'CUDA',
+    'Lua',
     'Multi-thread Programming',
   ],
   experiences: [
