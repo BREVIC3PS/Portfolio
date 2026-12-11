@@ -186,12 +186,6 @@ const CONFIG = {
       from: 'Feb 2024',
       to: 'Present',
     },
-    {
-      company: 'FESCO',
-      position: 'Software Engineer',
-      from: 'April 2023',
-      to: 'August 2023',
-    },
   ],
   certifications: [
     // {
